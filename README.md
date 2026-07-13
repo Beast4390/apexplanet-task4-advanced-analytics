@@ -279,8 +279,6 @@ B.Tech – Computer Science & Design
 
 Aspiring Data Scientist
 
-**GitHub:** https://github.com/Beast4390
-
 **LinkedIn:** https://www.linkedin.com/in/nikhil-gembali/
 
 ---
